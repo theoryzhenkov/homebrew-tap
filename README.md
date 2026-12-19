@@ -12,6 +12,7 @@ brew install <tool-name>
 ## Available Formulas
 
 - fig: That is fig: the stupid file manager
+- relay: Coordination mesh for coding agents across repos, machines, and teams
 
 ## Development
 
