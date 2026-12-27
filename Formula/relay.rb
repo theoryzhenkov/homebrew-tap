@@ -5,23 +5,23 @@ class Relay < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/theoryzhenkov/repo.relay/releases/download/v0.3.0/relay-v0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d8228a2111d9db669b921e33bec84d7c10b22469a9660db85fb472c51ce0659e"
+      url "https://github.com/theoryzhenkov/repo.relay/releases/download/v0.4.0/relay-v0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "04fae04d99e5657275cb97079785c1e141110cd7e74476ac281a6e43eeab8285"
     end
     on_intel do
-      url "https://github.com/theoryzhenkov/repo.relay/releases/download/v0.3.0/relay-v0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "94cdccb5b0b5baf9a6e9e5f39605783bf969d59fe083106bcb104ba78a79f75f"
+      url "https://github.com/theoryzhenkov/repo.relay/releases/download/v0.4.0/relay-v0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "d477a8beec1de90795fcc4449d8b27a5dbcf440b9d574862ca4350a3e632174d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/theoryzhenkov/repo.relay/releases/download/v0.3.0/relay-v0.3.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ae136ed1bdbb3b7b40d98e8f0dacbecbcef6b83b0e31fa58f0bdca3421c9605f"
+      url "https://github.com/theoryzhenkov/repo.relay/releases/download/v0.4.0/relay-v0.4.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "512dbb09505b7f1c92ae00beb0c2e277406ff98977866a36bcb9da51ab9022a2"
     end
     on_intel do
-      url "https://github.com/theoryzhenkov/repo.relay/releases/download/v0.3.0/relay-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e8a89d5bf1f8ee10889afc7f5df6556cf6bac6957fcfeb67118e9d866a0d1a21"
+      url "https://github.com/theoryzhenkov/repo.relay/releases/download/v0.4.0/relay-v0.4.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6251017bb3dee40d530b1deaf98b586d86ac2554ffe2b2d51ed7bb5b6a4bfb24"
     end
   end
 
